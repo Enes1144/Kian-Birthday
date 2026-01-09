@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/kian-birthday/static/css/main.b85935b0.css",
+    "main.js": "/kian-birthday/static/js/main.d5cbe938.js",
+    "index.html": "/kian-birthday/index.html",
+    "main.b85935b0.css.map": "/kian-birthday/static/css/main.b85935b0.css.map",
+    "main.d5cbe938.js.map": "/kian-birthday/static/js/main.d5cbe938.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b85935b0.css",
+    "static/js/main.d5cbe938.js"
+  ]
+}
